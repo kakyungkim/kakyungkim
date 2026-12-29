@@ -1,10 +1,10 @@
 ## Ka-Kyung Kim, Ph.D.
 
-**From specimen to clinical decision.** I design and operate genomics analysis that ends up in reports and services a hospital actually uses, and I measure how far those results can be trusted.
+**Clinical genomics and healthcare business development.** I have led clinical genomics teams, overseen genomic analyses for multicenter trials, and managed whole-genome analysis on AWS. I also build AI agents that keep the evidence behind each conclusion, so a person can check it.
 
-Chief Researcher, Diagnosis Division, **Cytogen**, CTC-based liquid biopsy, Seoul, Korea.
+Healthcare Presales & Business Development, **NDS (Nongshim)**, Seoul, Korea. Previously Cytogen, Theragen Bio, and Macrogen.
 
-Genomics, multi-omics, and clinical data across research and industry. `20+` peer-reviewed papers, `7` institutions and companies, and `4` degrees across computer science, life science, and molecular medicine.
+Genomics, multi-omics, and clinical data across research and industry. `20+` peer-reviewed papers and `4` degrees across computer science, life science, health and business, and molecular medicine.
 
 [Portfolio](https://kakyungkim.github.io) | [Blog](https://kakyungkim.github.io/en/) | [CV](https://kakyungkim.github.io/assets/home/KaKyung-Kim-CV.pdf) | [Google Scholar](https://scholar.google.com/citations?user=jSjoINAAAAAJ) | [ORCID](https://orcid.org/0009-0001-9380-597X) | [LinkedIn](https://www.linkedin.com/in/kakyungkim/) | <kakyung.kim@gmail.com>
 
@@ -12,10 +12,12 @@ Genomics, multi-omics, and clinical data across research and industry. `20+` pee
 
 ### Recent highlights
 
+- **2026.12:** Joined **NDS (Nongshim)** in healthcare presales and business development.
 - **2026.11:** Led the five-member **Team FlyGate** to **first place at the Korea Agentic AI Hackathon 2026**, held during NVIDIA AI Day Seoul. FlyGate connects pre-market protein-drug binding prediction with post-market pharmacovigilance in an evidence-gated AI agent. The team received an NVIDIA DGX Spark.
-- **2026.11:** Oral presentation accepted at **BIOINFO 2026 / GIW XXXV / ISCB-Asia** (22 of 287 submissions): a reliability map for per-gene multiome RNA velocity parameters. A second abstract from the same harness was accepted as a poster.
-- **2026:** Shipped a **cell image review assistant** in-house, trained on 1,531 cells drawn from reader decisions. Slide-level cross-validation had inflated agreement to kappa 0.910; re-splitting at the specimen level to block leakage brought it to 0.704, and the corrected figure is the one that shipped. Confidence-based triage cut the cells needing priority human confirmation by 70%.
-- **2026:** Published an **ADMET split audit** on public data. Across 12 Therapeutics Data Commons tasks, a structure-disjoint split degraded all 12 (median drop 0.098); on screening metrics, top-10% hit rate fell on all 8 tasks tested and VDss went from 0.358 to 0.176 (p<0.001). Raising seeds from 5 to 15 narrowed the gaps enough to **retract three of my own initial conclusions**, and I published the correction. [Write-up (Korean)](https://kakyungkim.github.io/kr/2026/09/08/admet-split-audit/)
+- **2026.11:** Presented the RNA velocity study as a talk at **BIOINFO 2026 / GIW XXXV / ISCB-Asia** (22 of 287 submissions selected for oral presentation), and a computational pathology poster as co-first author.
+- **2026.10:** A reliability map for per-gene multiome RNA velocity parameters was accepted to the **ML4H 2026 Findings track** (first and corresponding author).
+- **2025-2026:** At Cytogen, built a **single-cell RNA analysis pipeline** for circulating tumor cells and developed and evaluated an AI model for cell image review.
+- **2026:** Published an **ADMET split audit** on public data. Performance fell on all 12 tasks when training and test compounds were separated by chemical structure. After repeated testing I withdrew three initial conclusions and published the corrections. [Write-up (Korean)](https://kakyungkim.github.io/kr/2026/09/08/admet-split-audit/)
 - **2026:** Fifth trend report in **BRIC View** (2026-T24, generative AI in biotech and drug discovery).
 - **Since 2026.06:** Two agent harnesses running in the open: [econ-radar](https://kakyungkim.github.io/econ-radar) daily, [paper-radar](https://kakyungkim.github.io/paper-radar) weekly.
 
@@ -38,6 +40,7 @@ Automate the interpretation, but leave the evidence so a person can check it.
 
 | Repository | What it does |
 |---|---|
+| [VeriVar](https://github.com/kakyungkim/VeriVar) | Citation-grounded interpretation of somatic cancer variants. An LLM mode and a rule-based mode run side by side. Research use only. |
 | [econ-radar](https://github.com/kakyungkim/econ-radar) | Agent harness publishing a daily economic digest weighted toward pharma, bio, and AI. Collection, selection, summarization, and publishing split across agents. Daily brief plus weekly roundup, running since June 2026. |
 | [paper-radar](https://github.com/kakyungkim/paper-radar) | Weekly digest of bioinformatics, clinical ML, and drug-discovery AI papers, sorted into three readings: method, clinic, and industry. |
 | [paper-production-harness](https://github.com/kakyungkim/paper-production-harness) | Topic-agnostic multi-agent harness that runs a paper from analysis through to the talk. CC BY 4.0. |
@@ -45,11 +48,11 @@ Automate the interpretation, but leave the evidence so a person can check it.
 | [pharmasignal-v0](https://github.com/kakyungkim/pharmasignal-v0) | Drug safety signal agent over regulatory filings and trial registries. Inference is routed by data sensitivity, so restricted material never reaches a commercial API. Agent Forge AI Hackathon Seoul 2026. |
 | [chillmcp](https://github.com/kakyungkim/chillmcp) | MCP server built with FastMCP: 12 model-callable tools and 5 interactive prompts, MIT licensed. SKT AI Summit Hackathon 2025. |
 
-Closed-source work includes **VeriVar**, a dual-mode somatic variant interpretation pipeline where an LLM mode and a rule-based mode run side by side and their disagreements serve as a verification signal, and **AutoBioX**, the multi-agent research harness behind the GIW 2026 abstracts.
+Also in progress: **AutoBioX**, the multi-agent research harness behind the RNA velocity study.
 
 ### Talks and writing
 
-- **BIOINFO 2026 / GIW XXXV / ISCB-Asia:** oral presentation, accepted 22 of 287 (Nov 2026, upcoming)
+- **BIOINFO 2026 / GIW XXXV / ISCB-Asia:** talk on RNA velocity and poster on computational pathology (Nov 2026)
 - **PseudoCon 2026:** the AutoBioX multi-agent pipeline
 - **ABDD Summit 2026, Stanford:** automated clinical reporting for oncology NGS: a dual-mode LLM pipeline (i-Talk and poster)
 - **Future of Medicine Symposium 2025:** single-cell QC standardization and an scRNA-seq and immunofluorescence pipeline (lightning talk)
@@ -59,7 +62,7 @@ I write up what I built and where I went wrong, in Korean and English: [kakyungk
 
 ### Awards
 
-Korea Agentic AI Hackathon, **First Place** (2026, Team FlyGate); Korea Clinical Datathon, **Grand Prize** (2019, sepsis prediction, KoNECT); Cheiron ResearchThon, Creative Academic Impact Award (2025); ABDD Summit, Best Poster (2024); KSMCB Annual Meeting, Outstanding Poster (2011)
+Korea Agentic AI Hackathon, **First Place** (2026, Team FlyGate); KNIH-KSBi Joint Healthcare AI Challenge, Bronze Prize (2026, individual entry); Korea Clinical Datathon, **Grand Prize** (2019, sepsis prediction, KoNECT); Cheiron ResearchThon, Creative Academic Impact Award (2025); ABDD Summit, Best Poster (2024); KSMCB Annual Meeting, Outstanding Poster (2011)
 
 ### Stack
 
