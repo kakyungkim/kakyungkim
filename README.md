@@ -62,7 +62,7 @@ I write up what I built and where I went wrong, in Korean and English: [kakyungk
 
 ### Awards
 
-Korea Agentic AI Hackathon, **First Place** (2026, Team FlyGate); KNIH-KSBi Joint Healthcare AI Challenge, Bronze Prize (2026, individual entry); Korea Clinical Datathon, **Grand Prize** (2019, sepsis prediction, KoNECT); Cheiron ResearchThon, Creative Academic Impact Award (2025); ABDD Summit, Best Poster (2024); KSMCB Annual Meeting, Outstanding Poster (2011)
+Korea Agentic AI Hackathon, **First Place** (2026, Team FlyGate); KNIH-KSBi Joint Healthcare AI Challenge, Bronze Prize (2026, individual entry); Korea Clinical Datathon, **Grand Prize** (2019, sepsis prediction, KoNECT); Cheiron ResearchThon, Creative Academic Impact Award (2025); ABDD Summit, Best Poster (2024)
 
 ### Stack
 
